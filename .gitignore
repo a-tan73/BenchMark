@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# Xcode: ユーザー固有の状態（ユーザー名やウィンドウ状態が入る）
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+
+# Claude Code のローカル設定（絶対パスやローカル権限が入る）
+.claude/settings.local.json
+
+# Swift Package Manager
+.build/
+.swiftpm/
